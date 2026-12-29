@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+random_input.csv
+chirp_input.csv
+unseen_input.csv
+*.keras
+*.h5
